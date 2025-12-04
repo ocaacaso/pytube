@@ -146,6 +146,7 @@ main_border_frame.pack(fill="both", expand=True, padx=10, pady=10)
 # pack_propagate(False) impedisce che si restringa sugli elementi
 main_border_frame.pack_propagate(False) 
 
+###########################################################################################################################
 
 # 1. HEADER CARD
 header_frame = ctk.CTkFrame(main_border_frame, width=520, height=110, corner_radius=25, fg_color=COLORE_HEADER)
@@ -158,6 +159,7 @@ label_logo.place(x=25, y=60)
 label_shapes = ctk.CTkLabel(header_frame, text="☁ ● ■", font=("Arial", 30), text_color="#7E68A8")
 label_shapes.place(x=220, y=35)
 
+###########################################################################################################################
 
 # 2. INPUT URL
 frame_url = ctk.CTkFrame(main_border_frame, width=520, height=38, corner_radius=19, fg_color=COLORE_INPUT_BG)
@@ -174,6 +176,7 @@ entry_url.pack(side="left", fill="x", expand=True)
 lbl_star = ctk.CTkLabel(frame_url, text="☆", text_color="#757575", font=("Arial", 14))
 lbl_star.pack(side="right", padx=(5, 15))
 
+###########################################################################################################################
 
 # 3. RIGA CARTELLA + SFOGLIA
 frame_row_2 = ctk.CTkFrame(main_border_frame, fg_color="transparent", width=520, height=38)
@@ -198,6 +201,7 @@ btn_sfoglia = ctk.CTkButton(frame_row_2, text="Sfoglia", command=scegli_cartella
                             fg_color="#E0E0E0", text_color="#333", hover_color="#D6D6D6")
 btn_sfoglia.pack(side="right") # Allineato a destra nel frame row
 
+###########################################################################################################################
 
 # 4. TOGGLE E DOWNLOAD
 switch_tipo = ctk.CTkSegmentedButton(main_border_frame, values=["Video", "Audio"],
@@ -214,6 +218,7 @@ btn_scarica = ctk.CTkButton(main_border_frame, text="Scarica", command=avvia_dow
                             hover_color="#D1C4E9", font=("Arial", 14, "bold"))
 btn_scarica.pack(pady=(0, 15))
 
+###########################################################################################################################
 
 # 5. PROGRESS BAR (Dentro al bordo, in fondo)
 # La progress bar sostituisce la linea decorativa
